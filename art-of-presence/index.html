@@ -16,9 +16,11 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
   .film{margin:0 0 20px;}
   .film-frame{position:relative; display:block; width:100%; aspect-ratio:16/9; padding:0; border:1px solid var(--hairline); border-radius:4px; cursor:pointer; overflow:hidden; background:linear-gradient(135deg,#2a2f3a 0%,#161C28 55%,#3a2f22 100%);}
   .film-frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
-  .film-play{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:68px; height:68px; border-radius:50%; border:1px solid rgba(255,255,255,.7); display:flex; align-items:center; justify-content:center; background:rgba(22,28,40,.35); transition:background .25s;}
+  .film-still{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;}
+  .film-frame::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(22,28,40,.45) 0%,rgba(22,28,40,0) 45%); pointer-events:none;}
+  .film-play{position:absolute; z-index:1; left:20%; top:50%; transform:translate(-50%,-50%); width:68px; height:68px; border-radius:50%; border:1px solid rgba(255,255,255,.7); display:flex; align-items:center; justify-content:center; background:rgba(22,28,40,.35); transition:background .25s;}
   .film-frame:hover .film-play{background:rgba(156,122,60,.55);}
-  .film-note{position:absolute; left:18px; bottom:14px; color:rgba(255,255,255,.75); font-size:.68rem; letter-spacing:.2em; text-transform:uppercase;}
+  .film-note{position:absolute; z-index:1; left:18px; bottom:14px; color:rgba(255,255,255,.75); font-size:.68rem; letter-spacing:.2em; text-transform:uppercase;}
   .film figcaption{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 20px; margin-top:12px; font-size:.85rem;}
   .film figcaption a{text-decoration:none; color:var(--bronze); font-weight:600; font-size:.74rem; letter-spacing:.14em; text-transform:uppercase;}
 </style>
@@ -73,6 +75,7 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
             <div>
                 <figure class="film" id="film">
                     <button type="button" class="film-frame" data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1EptzcMsXX%2F&amp;show_text=false&amp;autoplay=true" aria-label="Play The Art of Presence film (loads Facebook's player)">
+                        <img class="film-still" src="/art-of-presence/images/film-still-1280.webp" srcset="/art-of-presence/images/film-still-800.webp 800w, /art-of-presence/images/film-still-1280.webp 1280w" sizes="(min-width: 900px) 700px, 100vw" width="1280" height="720" alt="A woman in a bronze gown reads a script at dusk, the hotel's sail-shaped tower behind her" loading="lazy" decoding="async">
                         <span class="film-play"><svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1.5v19l17-9.5z" fill="#fff"/></svg></span>
                         <span class="film-note">Plays from Facebook</span>
                     </button>

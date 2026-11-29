@@ -8,10 +8,6 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
   .case .cap p + p, .case .cap ul + p{margin-top:14px;}
   .case .cap ul{margin:0; padding-left:20px; color:var(--stone); font-size:.95rem; max-width:66ch;}
   .case .cap li{margin-bottom:6px;}
-  .gap{
-    border:1px dashed var(--bronze-soft); background:var(--card); color:var(--stone);
-    padding:14px 18px; font-size:.88rem; border-radius:2px;
-  }
   .case-back{padding-top:0;}
   .film{margin:0 0 20px;}
   .film-frame{position:relative; display:block; width:100%; aspect-ratio:16/9; padding:0; border:1px solid var(--hairline); border-radius:4px; cursor:pointer; overflow:hidden; background:linear-gradient(135deg,#2a2f3a 0%,#161C28 55%,#3a2f22 100%);}
@@ -21,7 +17,7 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
   .film-play{position:absolute; z-index:1; left:20%; top:50%; transform:translate(-50%,-50%); width:68px; height:68px; border-radius:50%; border:1px solid rgba(255,255,255,.7); display:flex; align-items:center; justify-content:center; background:rgba(22,28,40,.35); transition:background .25s;}
   .film-frame:hover .film-play{background:rgba(156,122,60,.55);}
   .film-note{position:absolute; z-index:1; left:18px; bottom:14px; color:rgba(255,255,255,.75); font-size:.68rem; letter-spacing:.2em; text-transform:uppercase;}
-  .film figcaption{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 20px; margin-top:12px; font-size:.85rem;}
+  .film figcaption{display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px 20px; margin-top:12px; font-size:.85rem;}
   .film figcaption a{text-decoration:none; color:var(--bronze); font-weight:600; font-size:.74rem; letter-spacing:.14em; text-transform:uppercase;}
 </style>
 
@@ -41,8 +37,8 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
         <div class="cap reveal">
             <h3 class="serif">The brief</h3>
             <div>
-                <p>Marsa Al Arab opened in 2025 and entered The World's 50 Best Hotels within its first year, one of only three Middle East properties on the list. A property that arrives that way does not need to announce itself. It needs a campaign that gives people a reason to feel something specific about it, and a commercial engine underneath that turns the feeling into booked rooms.</p>
-                <p>The Art of Presence is that campaign. It refreshes annually; this is the 2026 edition.</p>
+                <p>Jumeirah Marsa Al Arab opened in 2025, entered The World's 50 Best Hotels in its first year, and rose to No. 15 in 2026. A property that arrives that way does not need to announce itself. It needs a campaign that gives people a reason to feel something specific about it, and a commercial engine underneath that turns the feeling into booked suites.</p>
+                <p>The guests it speaks to collect art, seek inspiration and want experiences that are intimate rather than mainstream. The Art of Presence puts them at the centre. It refreshes annually; this is the 2026 edition.</p>
             </div>
         </div>
 
@@ -50,27 +46,28 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
             <h3 class="serif">The idea</h3>
             <div>
                 <p>Presence as the thing luxury travel actually sells. Not the room, not the view, but the quality of attention a place makes possible.</p>
-                <p>The campaign is built as a protagonist-led film series across five creative territories. Each territory holds its own emotional axis and is allowed to stay there without drifting toward the others. That discipline is what keeps five separate films reading as one campaign rather than five unrelated pieces of content.</p>
+                <p>The campaign is a series of short films, each following a creative figure as a guest of the resort, engaging with it through their own art. Each chapter holds its own emotional axis and is allowed to stay there without drifting toward the others. That discipline is what keeps separate films reading as one campaign.</p>
             </div>
         </div>
 
         <div class="cap reveal">
             <h3 class="serif">The cast</h3>
             <div>
-                <p>Five protagonists, each anchoring a territory:</p>
+                <p>One protagonist per chapter, each matched to a source market:</p>
                 <ul>
-                    <li>Lauren Ho</li>
-                    <li>Roksanda Ilincic</li>
-                    <li>Tamara Kalinic with Filippo Testa</li>
-                    <li>Vika Gazinskaya</li>
-                    <li>Omar Al Gurg</li>
+                    <li><strong>The Art of Thought</strong>: Omar Al Gurg, multidisciplinary designer</li>
+                    <li><strong>The Art of Moments</strong>: Vika Gazinskaya</li>
+                    <li><strong>The Art of Words</strong>: Lauren Ho</li>
+                    <li><strong>The Art of Memories</strong>: Tamara Kalinic with Filippo Testa</li>
+                    <li><strong>The Art of Essence</strong>: Roksanda Ilincic MBE</li>
+                    <li><strong>The Art of Freedom</strong>: Tara Emad, added late in 2026</li>
                 </ul>
-                <!-- GAP 1: one line per protagonist, the creative territory and emotional axis their chapter holds. Replace the list above and remove this block. -->
-                <p class="gap">[Gap 1: territories. One line per protagonist on the territory and emotional axis their chapter holds. Do not publish without it.]</p>
+                <p class="serif" style="font-size:1.15rem; line-height:1.45; color:var(--ink); margin-top:22px;">"To be present means to be aware of what is around us. To be rooted in the ground we stand upon."</p>
+                <p style="margin-top:4px; font-size:.85rem;">Omar Al Gurg, The Art of Thought</p>
             </div>
         </div>
 
-        <div class="cap reveal" id="films">
+        <div class="cap reveal" id="films" style="align-items:start;">
             <h3 class="serif">The films</h3>
             <div>
                 <figure class="film" id="film">
@@ -80,13 +77,11 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
                         <span class="film-note">Plays from Facebook</span>
                     </button>
                     <figcaption>
-                        <span class="muted">The mashup film, five chapters cut as one.</span>
                         <a href="https://www.facebook.com/share/v/1EptzcMsXX/" target="_blank" rel="noopener noreferrer">Watch the film on Facebook &rarr;</a>
                     </figcaption>
                 </figure>
-                <!-- GAP 2 (rest): running time, the editorial idea behind the cut, and where it ran. -->
-                <p class="gap">[Gap 2: running time, the editorial idea behind cutting the five chapters into one film, and where it ran.]</p>
-                <p>Each chapter was planned, shot and cut as a standalone piece, then assembled into a single mashup film. Production feedback and edit direction ran through me across every cut.</p>
+                <p>Each chapter was planned, shot and cut as a standalone piece, in every format the channels need, from six-second edits to the full film. Production feedback and edit direction ran through me across every cut.</p>
+                <p>I planned the release as a sequence over five weeks: each film premieres first in its protagonist's home market, from the Gulf to Russia and the CIS to the UK and Europe, before it travels.</p>
             </div>
         </div>
 
@@ -94,28 +89,34 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
             <h3 class="serif">Media</h3>
             <div>
                 <p>Planned and executed with MAGNA as media partner, directed as client principal.</p>
-                <p>Paid distribution across Meta, TikTok, Snapchat, programmatic and Google, with funnel stages aligned to landing page and conversion logic rather than run as a flat awareness buy.</p>
-                <p>OTA channel reactivation across Koddi, Expedia and Trip.com, so the campaign pushed demand into both direct and partner channels rather than leaking it.</p>
-                <p>I scoped the buy, set the channel split and owned the budget and its return.</p>
-            </div>
-        </div>
-
-        <div class="cap reveal">
-            <h3 class="serif">Offline and PR</h3>
-            <div>
-                <p>The campaign was extended beyond screens into physical activation, planned and delivered alongside the property's PR team.</p>
-                <!-- GAP 3: the activations and roughly what coverage resulted; outlet names only where the coverage is public. Collaboration with PR, never "led PR". -->
-                <p class="gap">[Gap 3: offline and PR. What the activations were, and roughly what coverage resulted.]</p>
+                <p>Two funnel stages: awareness edits that invite people to explore, and consideration and booking edits that ask them to reserve. Across Meta, Google search, programmatic, Yandex and Sojern, with funnel stages aligned to landing page and conversion logic rather than run as a flat awareness buy.</p>
+                <p>OTA channel reactivation across Booking.com sponsored listings, Expedia and Trip.com, so the campaign pushed demand into both direct and partner channels rather than leaking it.</p>
+                <p>I scoped the buy, set the channel split and owned the budget and its return, moving spend toward the markets that booked and opening new ones as results came in.</p>
             </div>
         </div>
 
         <div class="cap reveal">
             <h3 class="serif">Owned channels</h3>
             <div>
-                <p>Landing pages built for each phase of the campaign, with conversion logic matched to the media driving traffic to them.</p>
-                <p>Instagram rollout carrying the chapters into the property's own audience.</p>
+                <p>A suites landing page led by film traffic: each film leads to the suite its protagonist stayed in, with the other films a click away. It closes on one line: "You've already seen what's possible through the eyes of our protagonists. We invite you to discover what's possible when the story is your own."</p>
+                <p>An Instagram launch sequence for each chapter (teaser, carousel, then the full film), built once and repeated for every protagonist. Paid social copy for both funnel stages, and a Saudi Eid campaign in English and Arabic.</p>
                 <p>Email at two sends per month, including the weekday stay campaign built on the line "planned around you, the calendar can wait," taking a guest from a caviar and oyster breakfast at The Fore through a Rialto lunch, a Commodore Club terrace sunset and dinner at Madame Li.</p>
                 <p>Tone of voice governed end to end across brand, paid, CRM and corporate communications, so terminology and cadence held across every surface the campaign touched.</p>
+            </div>
+        </div>
+
+        <div class="cap reveal">
+            <h3 class="serif">Offline and PR</h3>
+            <div>
+                <p>The films carried into guests' hands. Omar Al Gurg's MODU Method stools, made in miniature, wait in the top suites as a gift. Lauren Ho's coffee table book and postcards sit in the rooms. Art-inspired experiences run on and off the resort around Art Dubai, Ramadan and the National Days.</p>
+                <p>Editorial stories with individual protagonists, planned and delivered alongside the property's PR team.</p>
+            </div>
+        </div>
+
+        <div class="cap reveal">
+            <h3 class="serif">How it was measured</h3>
+            <div>
+                <p>I set up the measurement: a KPI scorecard, and a two-weekly report setting media against bookings for the commercial meeting, now part of the corporate reporting. It speaks the commercial team's language, revenue per dirham of advertising rather than marketing terms, and never adds platform-reported revenue to direct bookings, because the two overlap.</p>
             </div>
         </div>
 
@@ -123,8 +124,14 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
             <h3 class="serif">What it did</h3>
             <div>
                 <p>Double-digit ROAS across a six-figure media budget, with ADR sustained above the competitive set. The campaign generated demand without discounting rate, which is the harder version of the result.</p>
-                <!-- GAP 4 (optional): reach, video completion, engagement, direct booking shift or social growth, order of magnitude only. Remove this block if not used. -->
-                <p class="gap">[Gap 4, optional: further results, order of magnitude only.]</p>
+                <p>The films did the selling: campaign assets drove booking starts at about a fifth of the cost of generic seasonal ads. Average booking value on jumeirah.com rose by about a third, as targeting put value ahead of volume.</p>
+            </div>
+        </div>
+
+        <div class="cap reveal">
+            <h3 class="serif">What comes next</h3>
+            <div>
+                <p>The results wrote the next brief. I wrote the 2027 strategy and the agency brief from them: keep the protagonists and the path from film to booking; cast recognised authorities in their field; choose markets on demand evidence first; build the offline moments into each idea from the start; and measure brand lift and share of voice, not only the funnel.</p>
             </div>
         </div>
 

@@ -13,6 +13,14 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
     padding:14px 18px; font-size:.88rem; border-radius:2px;
   }
   .case-back{padding-top:0;}
+  .film{margin:0 0 20px;}
+  .film-frame{position:relative; display:block; width:100%; aspect-ratio:16/9; padding:0; border:1px solid var(--hairline); border-radius:4px; cursor:pointer; overflow:hidden; background:linear-gradient(135deg,#2a2f3a 0%,#161C28 55%,#3a2f22 100%);}
+  .film-frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+  .film-play{position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:68px; height:68px; border-radius:50%; border:1px solid rgba(255,255,255,.7); display:flex; align-items:center; justify-content:center; background:rgba(22,28,40,.35); transition:background .25s;}
+  .film-frame:hover .film-play{background:rgba(156,122,60,.55);}
+  .film-note{position:absolute; left:18px; bottom:14px; color:rgba(255,255,255,.75); font-size:.68rem; letter-spacing:.2em; text-transform:uppercase;}
+  .film figcaption{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 20px; margin-top:12px; font-size:.85rem;}
+  .film figcaption a{text-decoration:none; color:var(--bronze); font-weight:600; font-size:.74rem; letter-spacing:.14em; text-transform:uppercase;}
 </style>
 
 <header class="hero wrap case-head" id="top">
@@ -63,8 +71,18 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
         <div class="cap reveal" id="films">
             <h3 class="serif">The films</h3>
             <div>
-                <!-- GAP 2: the mashup film. If it is on YouTube or Vimeo, embed it here, lazy-loaded (loading="lazy" on the iframe, or a still that loads the player on click). If not, a still and "Film available on request". -->
-                <p class="gap">[Gap 2: the mashup film. Running time, the editorial idea behind cutting the five chapters into one film, where it ran, and the film or a still. Do not publish without it.]</p>
+                <figure class="film" id="film">
+                    <button type="button" class="film-frame" data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1EptzcMsXX%2F&amp;show_text=false&amp;autoplay=true" aria-label="Play The Art of Presence film (loads Facebook's player)">
+                        <span class="film-play"><svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1.5v19l17-9.5z" fill="#fff"/></svg></span>
+                        <span class="film-note">Plays from Facebook</span>
+                    </button>
+                    <figcaption>
+                        <span class="muted">The mashup film, five chapters cut as one.</span>
+                        <a href="https://www.facebook.com/share/v/1EptzcMsXX/" target="_blank" rel="noopener noreferrer">Watch the film on Facebook &rarr;</a>
+                    </figcaption>
+                </figure>
+                <!-- GAP 2 (rest): running time, the editorial idea behind the cut, and where it ran. -->
+                <p class="gap">[Gap 2: running time, the editorial idea behind cutting the five chapters into one film, and where it ran.]</p>
                 <p>Each chapter was planned, shot and cut as a standalone piece, then assembled into a single mashup film. Production feedback and edit direction ran through me across every cut.</p>
             </div>
         </div>
@@ -113,3 +131,20 @@ title: The Art of Presence for Endless Possibilities | Case study | Ifeanyi "Ify
 <section class="wrap case-back">
     <p class="tools"><a href="/#work">Back to Selected Work</a></p>
 </section>
+
+<script>
+  // Facebook's player loads only when the visitor presses play.
+  (function(){
+    var b = document.querySelector('.film-frame');
+    if (!b) return;
+    b.addEventListener('click', function(){
+      var f = document.createElement('iframe');
+      f.src = b.getAttribute('data-src');
+      f.title = 'The Art of Presence for Endless Possibilities, the film';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      b.replaceWith(Object.assign(document.createElement('div'), { className: 'film-frame' }));
+      document.querySelector('.film .film-frame').appendChild(f);
+    });
+  })();
+</script>
